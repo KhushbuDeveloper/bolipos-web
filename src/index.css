@@ -33,10 +33,15 @@
   }
 
   /* Stagger helper for adjacent fade-up siblings */
-  .fade-up-2 { animation-delay: 0.12s; }
+  .fade-up-2 {
+    animation-delay: 0.12s;
+  }
 
   .hover-lift {
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      border-color 0.25s ease;
   }
   .hover-lift:hover {
     transform: translateY(-4px);

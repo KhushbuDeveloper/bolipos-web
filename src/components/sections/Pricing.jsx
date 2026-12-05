@@ -1,7 +1,7 @@
 import { Check, Phone, FileText } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import { pricingPlans } from "../data/siteData";
-import { WHATSAPP_NUMBER, whatsappLinks } from "../lib/whatsapp";
+import { pricingPlans } from "../../data/siteData";
+import { WHATSAPP_NUMBER, whatsappLinks } from "../../lib/whatsapp";
 
 export default function Pricing() {
   return (
@@ -17,8 +17,8 @@ export default function Pricing() {
             when you're ready
           </h2>
           <p className="mt-3 text-[14.5px] text-muted">
-            Start with full access, no upfront payment and no card. You only
-            choose a paid plan after your free month.
+            Start with full access, no upfront payment and no card. You only choose a paid plan
+            after your free month.
           </p>
         </div>
 
@@ -74,9 +74,7 @@ export default function Pricing() {
               <FileText size={20} strokeWidth={2.2} />
             </span>
             <div>
-              <p className="text-[15px] font-bold leading-tight text-ink">
-                Need something custom?
-              </p>
+              <p className="text-[15px] font-bold leading-tight text-ink">Need something custom?</p>
               <p className="mt-0.5 text-[12.5px] leading-snug text-muted">
                 Unlimited stores, custom pricing and a dedicated account manager.
               </p>

@@ -1,6 +1,6 @@
 import { Play } from "lucide-react";
 import { useState } from "react";
-import { howItWorks } from "../data/siteData";
+import { howItWorks } from "../../data/siteData";
 
 export default function HowItWorks() {
   const [playing, setPlaying] = useState(false);

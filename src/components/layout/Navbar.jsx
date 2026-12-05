@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import Button from "./Button";
-import { navLinks } from "../data/siteData";
-import { openWhatsApp } from "../lib/whatsapp";
+import Button from "../ui/Button";
+import { navLinks } from "../../data/siteData";
+import { openWhatsApp } from "../../lib/whatsapp";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -13,7 +13,7 @@ export default function Navbar() {
         {/* Logo */}
         <a href="#top" className="flex shrink-0 items-center">
           <img
-            src="/images/logo/logo-full.png"
+            src="/images/brand/logo-full.png"
             alt="BoliPOS — Voice-enabled Billing"
             className="h-9 w-auto object-contain sm:h-10"
           />

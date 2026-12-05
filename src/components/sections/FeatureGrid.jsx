@@ -8,8 +8,8 @@ import {
   BarChart3,
   Store,
 } from "lucide-react";
-import FeatureCard from "./FeatureCard";
-import { featureGrid } from "../data/siteData";
+import FeatureCard from "../ui/FeatureCard";
+import { featureGrid } from "../../data/siteData";
 
 const ICONS = {
   "Voice Billing": Mic,

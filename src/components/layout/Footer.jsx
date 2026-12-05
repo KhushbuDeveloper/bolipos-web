@@ -1,5 +1,5 @@
 import { FaWhatsapp } from "react-icons/fa";
-import { whatsappLinks } from "../lib/whatsapp";
+import { whatsappLinks } from "../../lib/whatsapp";
 
 const legalLinks = [
   { label: "Privacy Policy", href: "/legal/privacy-policy.html" },
@@ -15,7 +15,7 @@ export default function Footer() {
           {/* Logo */}
           <a href="#top" className="flex shrink-0 items-center">
             <img
-              src="/images/logo/logo-full.png"
+              src="/images/brand/logo-full.png"
               alt="BoliPOS — Voice-enabled Billing"
               className="h-7 w-auto object-contain"
             />

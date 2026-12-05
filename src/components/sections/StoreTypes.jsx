@@ -1,12 +1,5 @@
-import {
-  ShoppingBasket,
-  Utensils,
-  Candy,
-  Nut,
-  Croissant,
-  Popcorn,
-} from "lucide-react";
-import { storeTypes } from "../data/siteData";
+import { ShoppingBasket, Utensils, Candy, Nut, Croissant, Popcorn } from "lucide-react";
+import { storeTypes } from "../../data/siteData";
 
 const ICONS = {
   "Kirana Store": ShoppingBasket,

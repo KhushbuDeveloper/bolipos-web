@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import { openWhatsApp } from "../lib/whatsapp";
+import { openWhatsApp } from "../../lib/whatsapp";
 
 export default function Hero() {
   return (
@@ -19,9 +19,8 @@ export default function Hero() {
           </h1>
 
           <p className="mt-6 max-w-[480px] text-[15px] leading-relaxed text-muted sm:text-base">
-            Bill by voice in seconds. Manage inventory, track payments,
-            Udhaar, and see daily insights — all in one simple app built for
-            Indian retailers.
+            Bill by voice in seconds. Manage inventory, track payments, Udhaar, and see daily
+            insights — all in one simple app built for Indian retailers.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
@@ -59,7 +58,7 @@ export default function Hero() {
           />
 
           <img
-            src="/images/app/hero-phones.png"
+            src="/images/sections/hero/hero-phones.png"
             alt="BoliPOS home dashboard and voice billing screens"
             className="relative h-full w-auto max-w-none object-contain"
           />

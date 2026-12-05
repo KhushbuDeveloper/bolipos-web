@@ -1,10 +1,10 @@
 import { X, Check, ArrowRight } from "lucide-react";
-import { whyReplace } from "../data/siteData";
+import { whyReplace } from "../../data/siteData";
 
 function LedgerIllustration() {
   return (
     <img
-      src="/images/ledger/paper-ledger.png"
+      src="/images/sections/why-replace/paper-ledger.png"
       alt="Open paper ledger book with handwritten entries"
       className="mx-auto w-[190px] shrink-0 object-contain sm:mx-0 sm:w-[210px]"
     />
@@ -15,7 +15,7 @@ function PhoneIllustration() {
   return (
     <div className="relative mx-auto w-[128px] shrink-0 sm:mx-0 sm:w-[142px]">
       <img
-        src="/images/app/bill-generated.png"
+        src="/images/sections/why-replace/bill-generated.png"
         alt="BoliPOS voice billing screen generating a bill"
         className="w-full object-contain drop-shadow-xl"
       />

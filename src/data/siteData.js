@@ -31,7 +31,11 @@ export const whyReplace = [
     highlighted: true,
     badge: "Why BoliPOS?",
     intro: "Visual billing, automatic reminders and live insights on any phone.",
-    points: ["Speak the items, bill is ready", "Udhaar + WhatsApp reminders", "Cloud backup, zero setup cost"],
+    points: [
+      "Speak the items, bill is ready",
+      "Udhaar + WhatsApp reminders",
+      "Cloud backup, zero setup cost",
+    ],
   },
 ];
 
@@ -49,25 +53,25 @@ export const howItWorks = [
     number: 1,
     title: "Speak the order",
     text: "Just tell BoliPOS what the customer is buying, in Hindi, English or your own language. No typing, no searching through menus.",
-    image: "/images/howitworks/step-1-speaking.webp",
+    image: "/images/sections/how-it-works/step-1-speaking.webp",
   },
   {
     number: 2,
     title: "Review the bill",
     text: "BoliPOS instantly lists the items, quantity and total. Check it once, and it's ready to print or share with the customer.",
-    image: "/images/howitworks/step-2-bill-summary.webp",
+    image: "/images/sections/how-it-works/step-2-bill-summary.webp",
   },
   {
     number: 3,
     title: "Choose payment",
     text: "Collect payment by cash, UPI or card, or let trusted customers pay later as Udhaar. Mix multiple payment types on the same bill.",
-    image: "/images/howitworks/step-3-payment-options.webp",
+    image: "/images/sections/how-it-works/step-3-payment-options.webp",
   },
   {
     number: 4,
     title: "Stock updates automatically",
     text: "Inventory drops the moment a sale is made. Your stock levels and sales reports update in real time, with zero manual entry.",
-    image: "/images/howitworks/step-4-stock-updated.webp",
+    image: "/images/sections/how-it-works/step-4-stock-updated.webp",
   },
 ];
 

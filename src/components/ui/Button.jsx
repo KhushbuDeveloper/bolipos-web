@@ -1,7 +1,6 @@
 const variants = {
   solid: "bg-brand text-white hover:bg-brand-dark shadow-card",
-  outline:
-    "bg-white text-brand-dark border border-line hover:border-brand hover:bg-brand-lighter",
+  outline: "bg-white text-brand-dark border border-line hover:border-brand hover:bg-brand-lighter",
 };
 
 const sizes = {

@@ -1,13 +1,13 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import FeatureGrid from "./components/FeatureGrid";
-import StoreTypes from "./components/StoreTypes";
-import WhyReplace from "./components/WhyReplace";
-import HowItWorks from "./components/HowItWorks";
-import SecurityStrip from "./components/SecurityStrip";
-import Pricing from "./components/Pricing";
-import FinalCTA from "./components/FinalCTA";
-import Footer from "./components/Footer";
+import Navbar from "./components/layout/Navbar";
+import Footer from "./components/layout/Footer";
+import Hero from "./components/sections/Hero";
+import FeatureGrid from "./components/sections/FeatureGrid";
+import StoreTypes from "./components/sections/StoreTypes";
+import WhyReplace from "./components/sections/WhyReplace";
+import HowItWorks from "./components/sections/HowItWorks";
+import SecurityStrip from "./components/sections/SecurityStrip";
+import Pricing from "./components/sections/Pricing";
+import FinalCTA from "./components/sections/FinalCTA";
 
 export default function App() {
   return (

@@ -1,6 +1,6 @@
 import { Play, Calendar } from "lucide-react";
 import { FaWhatsapp, FaApple } from "react-icons/fa";
-import { openWhatsApp, whatsappLinks } from "../lib/whatsapp";
+import { openWhatsApp, whatsappLinks } from "../../lib/whatsapp";
 
 export default function FinalCTA() {
   return (
@@ -24,9 +24,9 @@ export default function FinalCTA() {
                 store faster?
               </h2>
               <p className="mt-4 text-[14.5px] leading-relaxed text-ink/70">
-                Join thousands of retailers who trust BoliPOS every day. Bill by
-                voice, track inventory and manage payments — all from one simple
-                app built for Indian shopkeepers.
+                Join thousands of retailers who trust BoliPOS every day. Bill by voice, track
+                inventory and manage payments — all from one simple app built for Indian
+                shopkeepers.
               </p>
 
               <div className="mt-6 flex flex-wrap items-center gap-4">
@@ -67,7 +67,7 @@ export default function FinalCTA() {
 
             <div className="flex shrink-0 flex-col items-center rounded-2xl bg-white p-5 shadow-soft">
               <img
-                src="/images/cta/qr-code.webp"
+                src="/images/sections/final-cta/qr-code.webp"
                 alt="Scan to install the BoliPOS app from the Google Play Store"
                 className="h-[140px] w-[140px] object-contain"
               />
@@ -77,8 +77,7 @@ export default function FinalCTA() {
 
           <div className="relative mt-8 border-t border-line-green pt-5">
             <p className="text-center text-[13px] text-muted">
-              The app is optional. You can also bill using BoliPOS right from your
-              phone's browser.
+              The app is optional. You can also bill using BoliPOS right from your phone's browser.
             </p>
           </div>
         </div>
