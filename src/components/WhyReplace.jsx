@@ -3,35 +3,22 @@ import { whyReplace } from "../data/siteData";
 
 function LedgerIllustration() {
   return (
-    <svg
-      viewBox="0 0 160 140"
-      className="mx-auto h-24 w-28 shrink-0 sm:mx-0 sm:h-28 sm:w-32"
-      aria-hidden
-    >
-      <rect x="27" y="22" width="108" height="94" rx="7" fill="#EDEFF2" stroke="#D7DBE0" strokeWidth="1.5" transform="rotate(-7 81 69)" />
-      <rect x="22" y="17" width="108" height="94" rx="7" fill="#F6F7F8" stroke="#D7DBE0" strokeWidth="1.5" transform="rotate(-3 81 64)" />
-      <rect x="18" y="12" width="112" height="98" rx="7" fill="#FFFFFF" stroke="#C9CFD6" strokeWidth="1.5" />
-      <line x1="44" y1="12" x2="44" y2="110" stroke="#F3B9B9" strokeWidth="1.5" />
-      {[28, 42, 56, 70, 84, 98].map((y) => (
-        <line key={y} x1="50" y1={y} x2="120" y2={y} stroke="#DFE3E8" strokeWidth="1.5" />
-      ))}
-    </svg>
+    <img
+      src="/images/ledger/paper-ledger.png"
+      alt="Open paper ledger book with handwritten entries"
+      className="mx-auto w-[190px] shrink-0 object-contain sm:mx-0 sm:w-[210px]"
+    />
   );
 }
 
 function PhoneIllustration() {
   return (
     <div className="relative mx-auto w-[128px] shrink-0 sm:mx-0 sm:w-[142px]">
-      <div className="overflow-hidden rounded-[26px] border-[5px] border-ink bg-ink shadow-elevated">
-        <div className="flex h-[225px] w-full flex-col items-center justify-center gap-3 bg-white px-2 text-center sm:h-[248px]">
-          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-brand text-white shadow-card">
-            <Check size={24} strokeWidth={3} />
-          </span>
-          <div className="flex items-center justify-center text-[12px] font-bold leading-tight text-ink">
-            <span>Bill Generated 🎉</span>
-          </div>
-        </div>
-      </div>
+      <img
+        src="/images/app/bill-generated.png"
+        alt="BoliPOS voice billing screen generating a bill"
+        className="w-full object-contain drop-shadow-xl"
+      />
       <div aria-hidden className="absolute -right-2.5 -top-2.5 flex -rotate-12 gap-[3px]">
         <span className="h-3 w-[2px] rounded-full bg-brand/50" />
         <span className="h-4 w-[2px] rounded-full bg-brand/70" />

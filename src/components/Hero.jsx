@@ -58,23 +58,11 @@ export default function Hero() {
             className="pointer-events-none absolute right-0 top-1/2 h-[85%] w-[85%] -translate-y-1/2 rounded-full bg-brand/15 blur-[70px]"
           />
 
-          {/* Back phone */}
-          <div className="absolute right-[8%] top-[6%] w-[190px] rotate-[4deg] overflow-hidden rounded-[32px] border-[6px] border-ink bg-ink shadow-elevated sm:w-[210px] lg:right-[2%]">
-            <img
-              src="/images/app/billing.png"
-              alt="BoliPOS billing screen"
-              className="aspect-[9/20] w-full object-cover object-top"
-            />
-          </div>
-
-          {/* Front phone */}
-          <div className="absolute right-[26%] top-[16%] w-[190px] -rotate-[6deg] overflow-hidden rounded-[32px] border-[6px] border-ink bg-ink shadow-elevated sm:w-[210px] lg:right-[24%]">
-            <img
-              src="/images/app/home.png"
-              alt="BoliPOS home dashboard screen"
-              className="aspect-[9/20] w-full object-cover object-top"
-            />
-          </div>
+          <img
+            src="/images/app/hero-phones.png"
+            alt="BoliPOS home dashboard and voice billing screens"
+            className="relative h-full w-auto max-w-none object-contain"
+          />
         </div>
       </div>
     </section>
